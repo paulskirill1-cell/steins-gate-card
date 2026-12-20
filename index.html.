@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Карточка аниме</title>
+
+<style>
+body {
+  background: #111;
+  color: white;
+  font-family: Arial;
+}
+
+.card {
+  background: #222;
+  width: 300px;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 100px auto;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+h2 {
+  margin-bottom: 8px;
+}
+
+.rating {
+  color: gold;
+}
+
+p {
+  color: #ccc;
+  line-height: 1.5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <img src="https://avatars.mds.yandex.net/i?id=79d4cae316fa74506d0d369b9301ced8_l-4220121-images-thumbs&n=13"
+       alt="Врата Штейна">
+
+  <h2>Врата Штейна</h2>
+
+  <div class="rating">★ 9.8/10</div>
+
+  <p>
+    Окабе Ринтаро и его друзья случайно
+    находят способ отправлять сообщения
+    в прошлое. Но эксперименты со временем
+    меняют их жизнь.
+  </p>
+</div>
+
+</body>
+</html>
